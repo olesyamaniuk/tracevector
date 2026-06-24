@@ -1,8 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const menuBtnRef = document.querySelector("[data-menu-button]");
-  const navListRef = document.querySelector(".a-y-navigation-list");
-  const headerRef = document.querySelector(".a-y-header");
-  const navigationRef = document.querySelector(".a-y-navigation");
+  const navListRef = document.querySelector(".a-u-navigation-list");
+  const headerRef = document.querySelector(".a-u-header");
+  const navigationRef = document.querySelector(".a-u-navigation");
 
   menuBtnRef.addEventListener("click", () => {
     menuBtnRef.classList.toggle("is-open");
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     navigationRef.classList.toggle("is-open");
   });
 
-  document.querySelectorAll(".a-y-navigation-link").forEach((n) =>
+  document.querySelectorAll(".a-u-navigation-link").forEach((n) =>
     n.addEventListener("click", () => {
       navListRef.classList.remove("is-open");
       menuBtnRef.classList.remove("is-open");
@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 function toggleAnswer(element) {
   const answer = element.nextElementSibling;
-  const buttonImg = element.querySelector(".a-y-toggle-button img");
+  const buttonImg = element.querySelector(".a-u-toggle-button img");
 
   answer.classList.toggle("open");
 
